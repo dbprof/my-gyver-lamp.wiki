@@ -1,7 +1,7 @@
 # MY GYVER LAMP
 Лампа Гайвера в моём исполнении. 
 Красивейший ночной светильник с возможностью управления с телефона по Wi-Fi.
-Отличается от [оригинала](https://www.youtube.com/watch?v=771-Okf0dYs&feature=youtu.be) автора управлением при помощи энкодера. 
+Отличается от [оригинала](https://www.youtube.com/watch?v=771-Okf0dYs) автора управлением при помощи энкодера. 
 По нажатию включается/выключается, поворот управляет яркостью, нажатие + поворот = смена режима.
 По умолчанию не подключается к Wi-Fi - включается сразу и светит.
 Подключается к Wi-Fi в случае подключения питания при нажатой кнопке энкодера.
@@ -33,4 +33,4 @@ https://aliexpress.ru/item/32983032723.html
 ![Схема подключения](https://github.com/dbprof/my-gyver-lamp/blob/master/schema.png)
 
 Видео сборки:
-[![Видео](https://github.com/dbprof/my-gyver-lamp/blob/master/video.png)](https://youtu.be/mLS2u-RiAHc)
+[![Видео](https://github.com/dbprof/my-gyver-lamp/blob/master/video.jpg)](https://youtu.be/sLPRGIahMeo)
